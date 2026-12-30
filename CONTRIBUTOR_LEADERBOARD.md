@@ -2,7 +2,7 @@
 
 This leaderboard is generated automatically for `sashatakpere/CODEVIBE-sashatakpere` by GitHub Actions.
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Scoring
 
@@ -31,8 +31,8 @@ Last updated: 2026-12-29
 | 15 | [@Smrithi-krishna](https://github.com/Smrithi-krishna) | 16 | 8 | 0 | 0 |
 | 16 | [@sricharan-213](https://github.com/sricharan-213) | 16 | 8 | 0 | 0 |
 | 17 | [@Tech4Aditya](https://github.com/Tech4Aditya) | 16 | 8 | 0 | 0 |
-| 18 | [@savniagrawal1701](https://github.com/savniagrawal1701) | 14 | 7 | 0 | 0 |
-| 19 | [@simran-nitj](https://github.com/simran-nitj) | 14 | 7 | 0 | 0 |
+| 18 | [@itssimx](https://github.com/itssimx) | 14 | 7 | 0 | 0 |
+| 19 | [@savniagrawal1701](https://github.com/savniagrawal1701) | 14 | 7 | 0 | 0 |
 | 20 | [@tazmeen24](https://github.com/tazmeen24) | 14 | 7 | 0 | 0 |
 | 21 | [@indresh404](https://github.com/indresh404) | 12 | 6 | 0 | 0 |
 | 22 | [@Mahi-19-design](https://github.com/Mahi-19-design) | 12 | 6 | 0 | 0 |
